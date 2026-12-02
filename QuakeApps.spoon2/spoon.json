@@ -1,0 +1,7 @@
+{
+  "name": "QuakeApps",
+  "author": "Ilya Zakirzyanov",
+  "version": "0.2.0",
+  "description": "Summon, position, and hide apps with Quake-style hotkeys.",
+  "minimumHSVersion": "1.0.0-beta.5"
+}
